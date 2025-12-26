@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Otp Section</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<form class="otpform">
+    <h2>Enter OTP</h2>
+
+    <p style="text-align: center;">We have sent a verification code to your email address.</p>
+    <br>
+    <br>    
+    <div class="otpInputs">
+        <input type="text" class="otpInput1" maxlength="1" required>
+        <input type="text" class="otpInput1" maxlength="1" required>
+        <input type="text" class="otpInput1" maxlength="1" required>
+        <input type="text" class="otpInput1" maxlength="1" required>
+    </div>
+    <br>
+    <button type="submit" class="verifyBtn">Verify</button>
+    <p>Don't receive the code? <a href="#" class="resendLink"></a></p>
+    <p class="error-message" style="color: red; display: none;">Invalid OTP. Please try again.</p>
+    <p class="success-message" style="color: green; display: none;">OTP verified successfully!</p>
+    <button type="button" class="resendBtn">Resend OTP</button>
+</form>
+</body>
+</html>
